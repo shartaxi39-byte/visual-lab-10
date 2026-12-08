@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWindowsForms>true</UseWindowsForms><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
+  <ItemGroup>
+    <Compile Update="EditorWindow.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="EditorWindow.Designer.cs"><DependentUpon>EditorWindow.cs</DependentUpon></Compile>
+    <Compile Update="FormText.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="FormText.Designer.cs"><DependentUpon>FormText.cs</DependentUpon></Compile>
+    <Compile Update="FormImage.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="FormImage.Designer.cs"><DependentUpon>FormImage.cs</DependentUpon></Compile>
+    <Compile Update="FindDialog.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="FindDialog.Designer.cs"><DependentUpon>FindDialog.cs</DependentUpon></Compile>
+  </ItemGroup>
+</Project>
